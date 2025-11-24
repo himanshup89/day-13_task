@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    color: black;
+}
+#nav{
+    padding: 10px 30px;;
+}
+#nav a{
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    margin-right: 30px;
+}
+#main>h1{
+    padding-left: 80px;
+    font-size: 250px;
+    font-weight: 350;
+}
+#btmleft{
+    position: absolute;
+    bottom: 20%;
+    left: 3%;
+    width: 300px;
+#btmleft h3{
+    font-size: 30px;
+}
+#btmleft p{
+    font-size: 18px;
+    margin-top: 5px;
+
+}
+}
+#btmleft h4{
+    margin-top: 30px;
+    font-size: 18px;
+}
+#bottombar{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 30px 70px; 
+    
+
+}
+#bottombar a{
+    color: black;
+    text-decoration: none;
+    font-size: 32px;
+}
+#main>img{
+    position: absolute;
+    height: 350px;
+}
+
+#main #first{
+    height: 280px;
+    top: 35%;
+    left: 70%;
+}
+#main #second{
+    height: 280px;
+    top: 55%;
+    left: 60%;
+}
+#main #third{
+    height: 280px;
+    top: 35%;
+    left: 48%;
+}
